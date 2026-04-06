@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "npcprotectorcommon",
+  "version": "${version}",
+
+  "name": "npcprotectorcommon",
+  "description": "",
+  "authors": [
+    "Gabriel Synapse"
+  ],
+  "contact": {},
+
+  "license": "All-Rights-Reserved",
+  "icon": "icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "novafenixproject.npcprotector.common.Main"
+    ]
+  },
+
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
